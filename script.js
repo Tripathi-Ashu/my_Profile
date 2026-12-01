@@ -13,7 +13,6 @@ const journeyLink=document.querySelector('.nav-links a[href="#journey"]');
 const journeySection=document.getElementById("journey");
 journeyLink?.addEventListener("click",()=> {
   if(!journeySection)return;
-  journeySection.hidden=false;
   journeySection.classList.add("visible");
 });
 
